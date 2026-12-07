@@ -127,15 +127,11 @@ A location-based tracking application exploring real-time location services and 
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=gifted-g1&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=gifted-g1\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="Kehinde's GitHub statistics" /> \</p>
+## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gifted-g1&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=gifted-g1\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used programming languages" /> \</p>
+<p align="center">   <img width="49%" src="[https://github-readme-stats.vercel.app/api?username=gifted-g1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=gifted-g1\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Stats" />   <img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gifted-g1&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=gifted-g1\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> </p>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=gifted-g1&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=gifted-g1\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak" /> \</p>
-
----
-
-## 🌐 Connect With Me
+<p align="center">   <img width="70%" src="[https://github-readme-streak-stats.herokuapp.com/?user=gifted-g1&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=gifted-g1\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> </p>
 
 - **GitHub:** [gifted-g1](https://github.com/gifted-g1)
 - **LinkedIn:** [Kehinde Awodele](https://www.linkedin.com/in/awodele-kehinde-133ab4315/)
