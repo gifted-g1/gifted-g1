@@ -1,133 +1,150 @@
-# Hi 👋, I'm Kehinde Awodele
+# Hi, I'm Kehinde Awodele 👋
 
-### DevOps & Cloud Engineer | Automating Infrastructure • CI/CD • Kubernetes • Cloud Native
+### DevOps & Cloud Engineer | Infrastructure Automation | CI/CD | Cloud-Native Systems
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=yournewusername&label=Profile%20views&color=0e75b6&style=flat" alt="yournewusername" /> </p>
+I build, automate, and deploy software systems with a focus on reliable infrastructure, efficient delivery pipelines, and scalable cloud-native applications.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=yournewusername" alt="gifted-g1" /></a> </p>
+I'm a DevOps and Cloud Engineering practitioner with a backend development background in Go. I enjoy understanding how applications work under the hood, automating the infrastructure that supports them, and improving the reliability of software delivery.
 
-<p align="left"> <a href="https://twitter.com/AGabriel154" target="blank"><img src="https://img.shields.io/twitter/follow/AGabriel154?logo=twitter&style=for-the-badge" alt="AGabriel154" /></a> </p>
+I'm particularly interested in **Cloud Infrastructure, Platform Engineering, Site Reliability Engineering (SRE), and DevSecOps.**
 
 ---
 
 ## 🚀 About Me
 
-I'm a **DevOps and Cloud Engineer** passionate about building robust infrastructure, automating workflows, and creating scalable cloud-native solutions. With a strong foundation in backend development, I bridge the gap between development and operations to deliver reliable, efficient systems.
-
-- 🔭 I'm currently building **Cloud-native infrastructure, CI/CD pipelines, and Kubernetes orchestration platforms**
-
-- 🌱 I'm currently mastering **Advanced Kubernetes, Terraform, DevSecOps, and Multi-cloud Architecture**
-
-- 👯 I'm looking to collaborate on **Open-source DevOps tools, Cloud automation projects, and Infrastructure as Code initiatives**
-
-- 🤝 I'm looking for help with **Complex distributed systems, Service Mesh architectures, and Cloud security best practices**
-
-- 💬 Ask me about **Kubernetes, Docker, CI/CD, Terraform, Cloud Architecture, and Site Reliability Engineering**
-
-- 📫 How to reach me **ayoreal2003@gmail.com**
-
-- ⚡ Fun fact **I break infrastructure to learn how to build it better — chaos engineering is my playground! 😄**
-
-- 👨‍💻 All my projects are available at **[https://github.com/yournewusername](https://github.com/yournewusername)**
-
-- 📝 I write about DevOps and Cloud at **[https://medium.com/@ayoreal2003](https://medium.com/@ayoreal2003)**
+- 🔭 Building and deploying backend applications and exploring production-grade infrastructure.
+- 🌱 Currently undertaking structured DevOps training at [**Pistis TechHub**](https://labs.pististechub.io/), strengthening my practical engineering skills.
+- ⚙️ Developing my capabilities in Linux, Docker, Kubernetes, Terraform, CI/CD, and cloud infrastructure.
+- 💻 Backend development experience with Go, Node.js, REST APIs, and relational databases.
+- 🤝 Interested in collaborating on open-source infrastructure, automation, and cloud-native projects.
+- 🎯 Career focus: DevOps Engineering, Cloud Infrastructure, Platform Engineering, and SRE.
+- 📫 Email: [**ayoreal2003@gmail.com**](mailto\:ayoreal2003@gmail.com)
+- 🌍 Location: Nigeria | Open to remote opportunities.
 
 ---
 
-## 🌐 Connect with Me
+## 🛠️ Technology Stack
 
-<p align="left">
-<a href="https://github.com/yournewusername" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="yournewusername" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/Kehinde Awodele" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Kehinde Awodele" height="30" width="40" /></a>
-<a href="https://instagram.com/aphek_official" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="aphek_official" height="30" width="40" /></a>
-<a href="https://twitter.com/AGabriel154" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="AGabriel154" height="30" width="40" /></a>
-<a href="https://medium.com/Aphek" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="Aphek" height="30" width="40" /></a>
-<a href="https://youtube.com/TheStackCraft" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="TheStackCraft" height="30" width="40" /></a>
-</p>
+The technologies below represent tools I work with, have used in projects, or am actively developing proficiency in.
 
----
+### Cloud & Infrastructure
 
-## 🛠️ DevOps & Cloud Toolchain
+- AWS
+- Linux
+- Terraform
+- Ansible
 
-### ☁️ Cloud Platforms
-<p align="left">
-  <a href="https://aws.amazon.com" target="_blank"><img src="https://skillicons.dev/icons?i=aws" alt="AWS" width="40" height="40"/></a>
-  <a href="https://azure.microsoft.com" target="_blank"><img src="https://skillicons.dev/icons?i=azure" alt="Azure" width="40" height="40"/></a>
-  <a href="https://cloud.google.com" target="_blank"><img src="https://skillicons.dev/icons?i=gcp" alt="GCP" width="40" height="40"/></a>
-</p>
+### Containers & Orchestration
 
-### 🐳 Containerization & Orchestration
-<p align="left">
-  <a href="https://www.docker.com" target="_blank"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="40" height="40"/></a>
-  <a href="https://kubernetes.io" target="_blank"><img src="https://skillicons.dev/icons?i=kubernetes" alt="Kubernetes" width="40" height="40"/></a>
-</p>
+- Docker
+- Kubernetes
 
-### 🏗️ Infrastructure as Code
-<p align="left">
-  <a href="https://www.terraform.io" target="_blank"><img src="https://skillicons.dev/icons?i=terraform" alt="Terraform" width="40" height="40"/></a>
-  <a href="https://www.ansible.com" target="_blank"><img src="https://skillicons.dev/icons?i=ansible" alt="Ansible" width="40" height="40"/></a>
-</p>
+### CI/CD & Automation
 
-### 🔄 CI/CD & Automation
-<p align="left">
-  <a href="https://www.jenkins.io" target="_blank"><img src="https://skillicons.dev/icons?i=jenkins" alt="Jenkins" width="40" height="40"/></a>
-  <a href="https://github.com/features/actions" target="_blank"><img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" width="40" height="40"/></a>
-  <a href="https://about.gitlab.com/stages-devops-lifecycle/" target="_blank"><img src="https://skillicons.dev/icons?i=gitlab" alt="GitLab CI" width="40" height="40"/></a>
-  <a href="https://circleci.com" target="_blank"><img src="https://cdn.simpleicons.org/circleci/555" alt="CircleCI" width="40" height="40"/></a>
-  <a href="https://travis-ci.org" target="_blank"><img src="https://cdn.simpleicons.org/travisci" alt="TravisCI" width="40" height="40"/></a>
-</p>
+- GitHub Actions
+- Jenkins
+- GitLab CI/CD
 
-### 📊 Monitoring & Observability
-<p align="left">
-  <a href="https://prometheus.io" target="_blank"><img src="https://skillicons.dev/icons?i=prometheus" alt="Prometheus" width="40" height="40"/></a>
-  <a href="https://grafana.com" target="_blank"><img src="https://skillicons.dev/icons?i=grafana" alt="Grafana" width="40" height="40"/></a>
-</p>
+### Monitoring & Observability
 
-### 💻 Programming Languages
-<p align="left">
-  <a href="https://golang.org" target="_blank"><img src="https://skillicons.dev/icons?i=go" alt="Go" width="40" height="40"/></a>
-  <a href="https://nodejs.org" target="_blank"><img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" width="40" height="40"/></a>
-  <a href="https://www.python.org" target="_blank"><img src="https://skillicons.dev/icons?i=python" alt="Python" width="40" height="40"/></a>
-  <a href="https://www.typescriptlang.org" target="_blank"><img src="https://skillicons.dev/icons?i=typescript" alt="TypeScript" width="40" height="40"/></a>
-  <a href="https://www.rust-lang.org" target="_blank"><img src="https://skillicons.dev/icons?i=rust" alt="Rust" width="40" height="40"/></a>
-</p>
+- Prometheus
+- Grafana
 
-### 🗄️ Databases
-<p align="left">
-  <a href="https://www.postgresql.org" target="_blank"><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="40" height="40"/></a>
-  <a href="https://www.mongodb.com" target="_blank"><img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" width="40" height="40"/></a>
-  <a href="https://www.mysql.com" target="_blank"><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="40" height="40"/></a>
-  <a href="https://redis.io" target="_blank"><img src="https://skillicons.dev/icons?i=redis" alt="Redis" width="40" height="40"/></a>
-</p>
+### Programming & Scripting
 
-### 🛠️ DevOps Tools
-<p align="left">
-  <a href="https://www.linux.org" target="_blank"><img src="https://skillicons.dev/icons?i=linux" alt="Linux" width="40" height="40"/></a>
-  <a href="https://git-scm.com" target="_blank"><img src="https://skillicons.dev/icons?i=git" alt="Git" width="40" height="40"/></a>
-  <a href="https://www.vagrantup.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vagrant/vagrant-original.svg" alt="Vagrant" width="40" height="40"/></a>
-  <a href="https://www.postman.com" target="_blank"><img src="https://skillicons.dev/icons?i=postman" alt="Postman" width="40" height="40"/></a>
-</p>
+- Go
+- Python
+- Bash
+- JavaScript
+- TypeScript
+
+### Databases & Caching
+
+- PostgreSQL
+- MySQL
+- MongoDB
+- Redis
+
+### Development & Collaboration
+
+- Git
+- GitHub
+- Postman
 
 ---
 
-## 📊 GitHub Stats
+## 📚 Current Learning & Professional Development
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=yournewusername&show_icons=true&locale=en&layout=compact" alt="yournewusername" /></p>
+**DevOps Engineering Training — [Pistis TechHub](https://labs.pististechub.io/)**
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=yournewusername&show_icons=true&locale=en" alt="yournewusername" /></p>
+Currently developing practical knowledge through structured learning, technical exercises, and hands-on engineering activities.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=yournewusername&" alt="yournewusername" /></p>
+Areas of professional development include:
+
+- Linux system administration
+- Containerization and orchestration
+- Infrastructure as Code
+- CI/CD pipeline engineering
+- Cloud infrastructure
+- Automation and deployment practices
+- Monitoring and system reliability
+
+My approach to learning is simple: understand the technology, implement it, document the process, and demonstrate what I've built.
 
 ---
 
-## 📌 Pinned Projects
+## 🚀 Selected Projects
 
-🚧 *Coming soon: My DevOps portfolio showcasing infrastructure automation, CI/CD pipelines, and cloud architectures!*
+### 1. ExamShield — Examination Integrity Platform
+
+An examination platform designed to improve examination security through identity verification, access control, and real-time monitoring.
+
+**My contributions:** Go backend development, DevOps, deployment, and technical leadership.
+
+**Technologies:** Go, React, MySQL, Docker, Git, WebSockets.
+
+[View Repository](https://github.com/gifted-g1/EXAMCBT)
+
+### 2. MediFlow — Hospital Patient Flow Platform
+
+A hospital patient-flow management platform designed to improve visibility into patient operations and healthcare resource allocation.
+
+**My contributions:** Go backend engineering, infrastructure, deployment, and technical leadership.
+
+**Technologies:** Go, Django, PostgreSQL, Redis, Docker.
+
+[View Repository](https://github.com/MediFlow-io/mediflow-platform)
+
+### 3. WAYA — Location-Based Rider Tracking
+
+A location-based tracking application exploring real-time location services and backend infrastructure.
+
+**Technologies:** Go, Gin, PostgreSQL, PostGIS, Redis.
+
+[View Repository](https://github.com/gifted-g1/WAYA)
 
 ---
 
-> *"Infrastructure as Code is not just about automation — it's about treating your infrastructure with the same rigor as your application code."*
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=gifted-g1&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=gifted-g1\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="Kehinde's GitHub statistics" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gifted-g1&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=gifted-g1\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used programming languages" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=gifted-g1&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=gifted-g1\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak" /> \</p>
 
 ---
 
-**💡 Pro Tip:** Replace `yournewusername` with your actual GitHub username and update the social links accordingly!
+## 🌐 Connect With Me
+
+- **GitHub:** [gifted-g1](https://github.com/gifted-g1)
+- **LinkedIn:** [Kehinde Awodele](https://www.linkedin.com/in/awodele-kehinde-133ab4315/)
+- **X:** [@AGabriel154](https://x.com/AGabriel154)
+- **Email:** [ayoreal2003@gmail.com](mailto\:ayoreal2003@gmail.com)
+- **DevOps Training:** [Pistis TechHub](https://labs.pististechub.io/)
+
+---
+
+> I believe reliable software starts with reliable engineering practices. My goal is to build infrastructure that makes software delivery more automated, secure, observable, and dependable.
+
+**Always learning. Always building. Always improving.** 🚀
