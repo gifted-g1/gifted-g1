@@ -124,9 +124,6 @@ A location-based tracking application exploring real-time location services and 
 [View Repository](https://github.com/gifted-g1/WAYA)
 
 ---
-
-## 📊 GitHub Statistics
-
 ## 📊 GitHub Statistics
 
 <p align="center">   <img width="49%" src="[https://github-readme-stats.vercel.app/api?username=gifted-g1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=gifted-g1\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Stats" />   <img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gifted-g1&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=gifted-g1\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> </p>
